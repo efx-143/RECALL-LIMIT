@@ -1,0 +1,131 @@
+{
+  "pack": "RECALL LIMIT \u2014 24 3D GLB Asset Pack",
+  "format": "glTF 2.0 binary (.glb), Y-up, +Z forward, grounded at y=0.0",
+  "total_files": 24,
+  "character_rig_nodes": [
+    "Head",
+    "Eyes",
+    "Hair_And_Brows",
+    "Leg_Left",
+    "Leg_Right",
+    "Shoe_Left",
+    "Shoe_Right",
+    "Arm_Left_Sleeve",
+    "Arm_Right_Sleeve",
+    "Hand_Left",
+    "Hand_Right"
+  ],
+  "animated_prop_pivots": {
+    "prop_clock.glb": {
+      "Clock_HourHand": [
+        0.0,
+        0.45,
+        0.08
+      ],
+      "Clock_MinuteHand": [
+        0.0,
+        0.45,
+        0.086
+      ],
+      "axis": "Z"
+    }
+  },
+  "assets": [
+    {
+      "file": "salesman.glb",
+      "kb": 254.1
+    },
+    {
+      "file": "insider.glb",
+      "kb": 234.9
+    },
+    {
+      "file": "victim_watchmaker.glb",
+      "kb": 247.0
+    },
+    {
+      "file": "victim_commuter.glb",
+      "kb": 233.6
+    },
+    {
+      "file": "victim_tycoon.glb",
+      "kb": 229.9
+    },
+    {
+      "file": "prop_calling_card.glb",
+      "kb": 22.5
+    },
+    {
+      "file": "prop_briefcase.glb",
+      "kb": 26.9
+    },
+    {
+      "file": "prop_cup.glb",
+      "kb": 47.8
+    },
+    {
+      "file": "prop_ledger.glb",
+      "kb": 24.0
+    },
+    {
+      "file": "prop_lamp.glb",
+      "kb": 43.1
+    },
+    {
+      "file": "prop_clock.glb",
+      "kb": 70.1
+    },
+    {
+      "file": "prop_turnstile.glb",
+      "kb": 23.4
+    },
+    {
+      "file": "watch_display_counter.glb",
+      "kb": 62.1
+    },
+    {
+      "file": "watchmaker_workbench.glb",
+      "kb": 85.4
+    },
+    {
+      "file": "station_bench.glb",
+      "kb": 25.6
+    },
+    {
+      "file": "streetlamp.glb",
+      "kb": 42.3
+    },
+    {
+      "file": "ticket_kiosk.glb",
+      "kb": 9.8
+    },
+    {
+      "file": "executive_desk.glb",
+      "kb": 13.7
+    },
+    {
+      "file": "executive_chair.glb",
+      "kb": 31.6
+    },
+    {
+      "file": "bookshelf.glb",
+      "kb": 123.6
+    },
+    {
+      "file": "bar_credenza.glb",
+      "kb": 51.7
+    },
+    {
+      "file": "terminal_kiosk.glb",
+      "kb": 8.8
+    },
+    {
+      "file": "styled_tree_planter.glb",
+      "kb": 53.5
+    },
+    {
+      "file": "cargo_crates.glb",
+      "kb": 8.9
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "models": {
+    "char_detective": "/assets/models/detective.glb?v=1",
+    "char_salesman": "/assets/models/salesman.glb?v=1",
+    "char_insider": "/assets/models/insider.glb?v=1",
+    "char_victim": "/assets/models/victim_watchmaker.glb?v=1",
+    "victim_watchmaker": "/assets/models/victim_watchmaker.glb?v=1",
+    "victim_commuter": "/assets/models/victim_commuter.glb?v=1",
+    "victim_tycoon": "/assets/models/victim_tycoon.glb?v=1",
+    "prop_calling_card": "/assets/models/prop_calling_card.glb?v=1",
+    "prop_briefcase": "/assets/models/prop_briefcase.glb?v=1",
+    "prop_cup": "/assets/models/prop_cup.glb?v=1",
+    "prop_ledger": "/assets/models/prop_ledger.glb?v=1",
+    "prop_lamp": "/assets/models/prop_lamp.glb?v=1",
+    "prop_clock": "/assets/models/prop_clock.glb?v=1",
+    "prop_turnstile": "/assets/models/prop_turnstile.glb?v=1",
+    "scene_a_watch_shop": "/assets/models/scene_a_watch_shop.glb?v=1",
+    "scene_b_station_alley": "/assets/models/scene_b_station_alley.glb?v=1",
+    "scene_c_glass_study": "/assets/models/scene_c_glass_study.glb?v=1"
+  },
+  "generatedImages": {
+    "portrait_detective": "/assets/generated/portrait_detective.webp",
+    "portrait_salesman": "/assets/generated/portrait_salesman.webp",
+    "portrait_insider": "/assets/generated/portrait_insider.webp",
+    "card_calling_card": "/assets/generated/card_calling_card.webp",
+    "card_scene_a_shop": "/assets/generated/card_scene_a_shop.webp",
+    "card_scene_b_alley": "/assets/generated/card_scene_b_alley.webp",
+    "card_scene_c_study": "/assets/generated/card_scene_c_study.webp",
+    "backdrop_void": "/assets/generated/backdrop_void.webp",
+    "tex_slate_grid": "/assets/generated/tex_slate_grid.webp"
+  },
+  "videoLoops": {
+    "title_void_loop": null,
+    "recall_fracture_loop": null,
+    "truth_shatter_sting": null
+  }
+}
